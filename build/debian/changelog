@@ -1,9 +1,17 @@
+kebianos-apt-repo (1.0.4) penguin; urgency=medium
+
+  * Se corrige la clave de ONLYOFFICE: estaba en formato keybox, que APT
+    no puede leer. Ahora es una clave OpenPGP exportada.
+  * Se corrige la zona horaria de la entrada 1.0.3 (-0500, no +0500).
+
+ -- KebianOS Developers <dev@kebianos.org>  Fri, 25 Dec 2026 14:59:27 -0500
+
 kebianos-apt-repo (1.0.3) penguin; urgency=medium
 
   * Se añade el repositorio oficial de ONLYOFFICE Desktop Editors.
   * Se instala la clave GPG de ONLYOFFICE en /usr/share/keyrings/onlyoffice.gpg.
 
- -- KebianOS Developers <dev@kebianos.org>  Thu, 24 Dec 2026 22:54:00 +0500
+ -- KebianOS Developers <dev@kebianos.org>  Thu, 24 Dec 2026 22:54:00 -0500
 
 kebianos-apt-repo (1.0.2) penguin; urgency=medium
 
