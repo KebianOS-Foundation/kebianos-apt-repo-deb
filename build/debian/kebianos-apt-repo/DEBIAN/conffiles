@@ -1,0 +1,4 @@
+/etc/apt/preferences.d/kebianos-kernel
+/etc/apt/sources.list.d/kebianos-apt.sources
+/etc/apt/sources.list.d/kebianos-backports.sources
+/etc/apt/sources.list.d/onlyoffice.sources

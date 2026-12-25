@@ -1,0 +1,18 @@
+Source: kebianos-apt-repo
+Section: admin
+Priority: optional
+Maintainer: KebianOS Developers <dev@kebianos.org>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/kebianos/kebianos-apt
+
+Package: kebianos-apt-repo
+Architecture: all
+Depends: ${misc:Depends}, gpg, debian-archive-keyring
+Description: APT repository configuration for KebianOS
+ This package configures the KebianOS APT repository by installing
+ the repository source list and the GPG verification key.
+ .
+ The repository provides KebianOS-specific packages for Debian-based
+ distributions.

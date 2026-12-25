@@ -1,0 +1,5 @@
+55f1683286de549db42791cfb4267aa7  usr/share/doc/kebianos-apt-repo/changelog.gz
+a720f21876bd86e3b0fc34d394001cf8  usr/share/doc/kebianos-apt-repo/copyright
+ae1f2440ab96e4589158a9236a9e1523  usr/share/keyrings/kebianos-apt.gpg
+945d7fbf3495e6002fe5eb6be91c898c  usr/share/keyrings/onlyoffice.gpg
+9b2aa55a78cf9dde41be4444631d0bb4  usr/share/lintian/overrides/kebianos-apt-repo

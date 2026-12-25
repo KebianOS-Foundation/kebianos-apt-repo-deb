@@ -1,0 +1,6 @@
+# Solo el kernel (y linux-base, que lo acompaña) se actualiza desde backports.
+# "src:" incluye todos los paquetes generados por ese código fuente.
+# 500 es la misma prioridad que stable, así que gana la versión más nueva.
+Package: src:linux src:linux-signed-amd64 src:linux-base
+Pin: release n=trixie-backports
+Pin-Priority: 500

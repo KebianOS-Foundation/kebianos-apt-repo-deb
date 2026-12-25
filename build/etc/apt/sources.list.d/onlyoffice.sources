@@ -1,0 +1,6 @@
+Types: deb
+URIs: https://download.onlyoffice.com/repo/debian
+Suites: squeeze
+Components: main
+Signed-By: /usr/share/keyrings/onlyoffice.gpg
+Description: ONLYOFFICE Desktop Editors Repository

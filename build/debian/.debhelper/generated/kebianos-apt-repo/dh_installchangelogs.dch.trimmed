@@ -1,0 +1,27 @@
+kebianos-apt-repo (1.0.3) penguin; urgency=medium
+
+  * Se añade el repositorio oficial de ONLYOFFICE Desktop Editors.
+  * Se instala la clave GPG de ONLYOFFICE en /usr/share/keyrings/onlyoffice.gpg.
+
+ -- KebianOS Developers <dev@kebianos.org>  Thu, 24 Dec 2026 22:54:00 +0500
+
+kebianos-apt-repo (1.0.2) penguin; urgency=medium
+
+  * Se activa trixie-backports y el kernel se actualiza desde ahi.
+
+ -- KebianOS Developers <dev@kebianos.org>  Fri, 25 Dec 2026 03:33:11 +0000
+
+kebianos-apt-repo (1.0.1) penguin; urgency=medium
+
+  * Se quita "Architectures: all" para que APT vea paquetes amd64.
+
+ -- KebianOS Developers <dev@kebianos.org>  Fri, 25 Dec 2026 02:31:32 +0000
+
+kebianos-apt-repo (1.0.0) stable; urgency=medium
+
+  * Initial release.
+  * Adds KebianOS APT repository configuration and GPG key.
+  * Uses modern DEB822 .sources format (Debian 13+ compatible).
+  * Installs keyring to /usr/share/keyrings/ (policy compliant).
+
+ -- KebianOS Developers <dev@kebianos.org>  Tue, 15 Dec 2026 15:50:00 +0500
