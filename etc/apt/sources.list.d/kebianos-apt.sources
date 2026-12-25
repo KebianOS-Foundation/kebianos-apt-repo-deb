@@ -1,0 +1,6 @@
+Types: deb
+URIs: https://kebianos.github.io/kebianos-apt
+Suites: penguin
+Components: main
+Signed-By: /usr/share/keyrings/kebianos-apt.gpg
+Description: KebianOS APT Repository
