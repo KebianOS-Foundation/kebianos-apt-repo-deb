@@ -1,0 +1,25 @@
+Format: 1.8
+Date: Sun, 27 Dec 2026 00:38:16 -0500
+Source: kebianos-apt-repo
+Binary: kebianos-apt-repo
+Architecture: all
+Version: 1.0.7
+Distribution: penguin
+Urgency: medium
+Maintainer: KebianOS Developers <dev@kebianos.org>
+Changed-By: Danny <danny@danny-hplaptop14ck0xxx>
+Description:
+ kebianos-apt-repo - APT repository configuration for KebianOS
+Changes:
+ kebianos-apt-repo (1.0.7) penguin; urgency=medium
+ .
+   * Actualiza la llave de firma y migra a apt.kebianos.com
+Checksums-Sha1:
+ 292ee2d7dbc21404891827236eede60846d82c13 5820 kebianos-apt-repo_1.0.7_all.deb
+ 2e51c24b21d3031f4fb83788acbbfec0d38f58a7 4978 kebianos-apt-repo_1.0.7_amd64.buildinfo
+Checksums-Sha256:
+ 2ec46e03474c0d4db779c784b219371fdbb3bf0d5d36aa414587457b2b4fafaa 5820 kebianos-apt-repo_1.0.7_all.deb
+ 50fcc76a4f5c514f8e97e4562dbd5707583739c9e9c648659f718978b385a414 4978 kebianos-apt-repo_1.0.7_amd64.buildinfo
+Files:
+ 209bc9d9daa1613bbc3f6e51fa3cdbb2 5820 admin optional kebianos-apt-repo_1.0.7_all.deb
+ 55115cf28f4cd2cc1e0c2ca117131555 4978 admin optional kebianos-apt-repo_1.0.7_amd64.buildinfo

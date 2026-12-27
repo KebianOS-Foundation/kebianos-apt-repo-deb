@@ -2,16 +2,16 @@ Format: 1.0
 Source: kebianos-apt-repo
 Binary: kebianos-apt-repo
 Architecture: all
-Version: 1.0.6
+Version: 1.0.7
 Checksums-Md5:
- 9dbc64ee9cf253e3673442f3a52c2d2e 8704 kebianos-apt-repo_1.0.6_all.deb
+ 209bc9d9daa1613bbc3f6e51fa3cdbb2 5820 kebianos-apt-repo_1.0.7_all.deb
 Checksums-Sha1:
- 75be694986e55a4785ac285944b5ec649d004b68 8704 kebianos-apt-repo_1.0.6_all.deb
+ 292ee2d7dbc21404891827236eede60846d82c13 5820 kebianos-apt-repo_1.0.7_all.deb
 Checksums-Sha256:
- 259fb7435c652a7d552faa49ef811d5c2890c85efbd01586764f8f2b63baac36 8704 kebianos-apt-repo_1.0.6_all.deb
+ 2ec46e03474c0d4db779c784b219371fdbb3bf0d5d36aa414587457b2b4fafaa 5820 kebianos-apt-repo_1.0.7_all.deb
 Build-Origin: Debian
 Build-Architecture: amd64
-Build-Date: Sun, 27 Dec 2026 00:34:18 -0500
+Build-Date: Sun, 27 Dec 2026 00:38:22 -0500
 Installed-Build-Depends:
  autoconf (= 2.72-3.1),
  automake (= 1:1.17-4),
@@ -168,4 +168,4 @@ Environment:
  LC_PAPER="es_CO.UTF-8"
  LC_TELEPHONE="es_CO.UTF-8"
  LC_TIME="es_CO.UTF-8"
- SOURCE_DATE_EPOCH="1798349641"
+ SOURCE_DATE_EPOCH="1798349896"

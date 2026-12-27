@@ -1,6 +1,6 @@
  dpkg-buildpackage -us -uc -ui -b
 dpkg-buildpackage: información: paquete fuente kebianos-apt-repo
-dpkg-buildpackage: información: versión de las fuentes 1.0.6
+dpkg-buildpackage: información: versión de las fuentes 1.0.7
 dpkg-buildpackage: información: distribución de las fuentes penguin
 dpkg-buildpackage: información: fuentes modificadas por Danny <danny@danny-hplaptop14ck0xxx>
  dpkg-source --before-build .
@@ -29,16 +29,17 @@ dh binary
    dh_gencontrol
    dh_md5sums
    dh_builddeb
-dpkg-deb: construyendo el paquete `kebianos-apt-repo' en `../kebianos-apt-repo_1.0.6_all.deb'.
- dpkg-genbuildinfo --build=binary -O../kebianos-apt-repo_1.0.6_amd64.buildinfo
- dpkg-genchanges --build=binary -O../kebianos-apt-repo_1.0.6_amd64.changes
+dpkg-deb: construyendo el paquete `kebianos-apt-repo' en `../kebianos-apt-repo_1.0.7_all.deb'.
+ dpkg-genbuildinfo --build=binary -O../kebianos-apt-repo_1.0.7_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../kebianos-apt-repo_1.0.7_amd64.changes
 dpkg-genchanges: información: binary-only upload (no source code included)
  dpkg-source --after-build .
 dpkg-buildpackage: información: subida sólo de binarios (no se incluye ninguna fuente)
-Now running lintian kebianos-apt-repo_1.0.6_amd64.changes ...
+Now running lintian kebianos-apt-repo_1.0.7_amd64.changes ...
 E: kebianos-apt-repo changes: bad-distribution-in-changes-file penguin
 E: kebianos-apt-repo changes: bogus-mail-host Changed-By danny@danny-hplaptop14ck0xxx
-E: kebianos-apt-repo: bogus-mail-host-in-debian-changelog danny@danny-hplaptop14ck0xxx (for version 1.0.6) [usr/share/doc/kebianos-apt-repo/changelog.gz:1]
+E: kebianos-apt-repo: bogus-mail-host-in-debian-changelog danny@danny-hplaptop14ck0xxx (for version 1.0.6) [usr/share/doc/kebianos-apt-repo/changelog.gz:7]
+E: kebianos-apt-repo: bogus-mail-host-in-debian-changelog danny@danny-hplaptop14ck0xxx (for version 1.0.7) [usr/share/doc/kebianos-apt-repo/changelog.gz:1]
 E: kebianos-apt-repo: package-installs-apt-preferences [etc/apt/preferences.d/kebianos]
 W: kebianos-apt-repo: maintainer-script-ignores-errors [postinst]
 Finished running lintian.

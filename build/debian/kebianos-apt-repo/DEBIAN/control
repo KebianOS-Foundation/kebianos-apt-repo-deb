@@ -1,8 +1,8 @@
 Package: kebianos-apt-repo
-Version: 1.0.6
+Version: 1.0.7
 Architecture: all
 Maintainer: KebianOS Developers <dev@kebianos.org>
-Installed-Size: 29
+Installed-Size: 26
 Depends: gpg, debian-archive-keyring
 Section: admin
 Priority: optional

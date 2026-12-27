@@ -1,3 +1,9 @@
+kebianos-apt-repo (1.0.7) penguin; urgency=medium
+
+  * Actualiza la llave de firma y migra a apt.kebianos.com
+
+ -- Danny <danny@danny-hplaptop14ck0xxx>  Sun, 27 Dec 2026 00:38:16 -0500
+
 kebianos-apt-repo (1.0.6) penguin; urgency=medium
 
   * Migra el repositorio de GitHub Pages a apt.kebianos.com
