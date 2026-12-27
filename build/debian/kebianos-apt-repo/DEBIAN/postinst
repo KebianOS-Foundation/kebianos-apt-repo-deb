@@ -1,0 +1,11 @@
+#!/bin/sh
+
+case "$1" in
+	configure)
+		rm -f /etc/apt/sources.list.d/kebianos-backports.sources
+		;;
+esac
+
+
+
+exit 0

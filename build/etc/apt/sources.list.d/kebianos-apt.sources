@@ -1,5 +1,5 @@
 Types: deb
-URIs: https://kebianos.github.io/kebianos-apt
+URIs: https://apt.kebianos.com
 Suites: penguin
 Components: main
 Signed-By: /usr/share/keyrings/kebianos-apt.gpg
